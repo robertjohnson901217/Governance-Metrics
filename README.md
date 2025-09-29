@@ -1,2 +1,15 @@
-# Governance-Metrics
-Governance-Metrics
+# DAO Voting Science (DAO 投票科学)
+
+本仓库致力于分析和改进去中心化自治组织（DAO）的治理模型和投票效率。
+
+本仓库旨在：
+1.  研究平方投票法（Quadratic Voting）和代币委托机制的数学原理。
+2.  追踪 DAO 中投票参与度低（Voter Apathy）的问题及其解决方案。
+
+---
+
+## 🗳️ 查看每日治理模型笔记
+
+所有最新的治理理论和案例分析都记录在以下文件中：
+
+**👉 点击这里查看 [LINKS.md](./LINKS.md)**
